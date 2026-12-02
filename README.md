@@ -11,13 +11,6 @@
 - 网络失败、空仓库、无效签名、过旧清单、未登记构建：暂停启动，可重试，保留 EXE。
 - 删除只针对发起校验的当前 EXE；不删除安装目录、模型、GLB、VRM、方案、配置、缓存、密钥或用户文件。
 
-## 发布者操作
-
-安装 `requirements.txt`，使用 Windows Python 运行 `publisher.py`。私钥保存在发布者本机 `%LOCALAPPDATA%\VertexViewerPublisher\manifest-signing-key.dpapi`，由当前 Windows 账户保护。私钥不会上传，也不能提交到本仓库；备份必须保留该 Windows 账户的解密能力。
-
-新部署才运行 `python publisher.py init-key`。已部署客户端固定了公钥，不能随意重新生成密钥。
-
-打包完成后登记最终文件：
 
 ```powershell
 python publisher.py release --build '1.0+2026-12-02.selection-camera.1' --exe 'G:\path\VertexViewer.exe' --days 30
