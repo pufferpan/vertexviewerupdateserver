@@ -1,5 +1,11 @@
 {
   "builds": {
+    "1.0+2026-12-02.credits.1": {
+      "not_after": 1798817518,
+      "sha256": "d5000c611a9161a4ef96fae6624663725120721526b2b69ca316bb1022475fb3",
+      "size": 163445896,
+      "state": "active"
+    },
     "1.0+2026-12-02.selection-camera.1": {
       "not_after": 1798795198,
       "sha256": "f3985e43d571c169a7e0f1f57a6015c8e6e12a66f52b8d485ae6ab73dc20b436",
@@ -10,18 +16,12 @@
       "not_after": 1798815900,
       "sha256": "bf2ca955d5dcb8ff05625aedbaebda4685a41da56f4b7462660a2edcae1b5f45",
       "size": 163444474,
-      "state": "active"
-    },
-    "1.0+2026-12-02.credits.1": {
-      "state": "active",
-      "sha256": "d5000c611a9161a4ef96fae6624663725120721526b2b69ca316bb1022475fb3",
-      "size": 163445896,
-      "not_after": 1798817518
+      "state": "revoked"
     }
   },
   "format": 1,
-  "issued_at": 1796225518,
+  "issued_at": 1796225932,
   "project": "VertexViewer",
-  "serial": 3,
-  "valid_until": 1804001518
+  "serial": 4,
+  "valid_until": 1804001932
 }
