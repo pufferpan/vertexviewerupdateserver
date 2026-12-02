@@ -63,7 +63,7 @@ def main(argv=None):
     release.add_argument('--exe', type=Path, required=True)
     release.add_argument('--days', type=int, default=30)
     release.add_argument('--retire-others', action='store_true',
-                         help='Compatibility flag; every release now revokes other builds automatically.')
+                         help='Explicitly revoke other builds; omit unless the publisher requests revocation.')
     revoke = sub.add_parser('revoke')
     revoke.add_argument('--build', required=True)
     args = parser.parse_args(argv)
@@ -92,11 +92,11 @@ def main(argv=None):
         previous = policy['builds'].get(args.build)
         if previous and (previous.get('state') in ('revoked','expired') or previous.get('sha256') != digest):
             raise SystemExit('Build IDs are immutable. Use a new build ID for changed or revoked executables.')
-        # A published test release replaces all older builds. This must not
-        # depend on remembering an optional CLI flag during each release.
-        for build, entry in policy['builds'].items():
-            if build != args.build:
-                entry['state'] = 'revoked'
+        # Preserve older builds unless revocation was explicitly requested.
+        if args.retire_others:
+            for build, entry in policy['builds'].items():
+                if build != args.build:
+                    entry['state'] = 'revoked'
         policy['builds'][args.build] = dict(state='active', sha256=digest,
             size=args.exe.stat().st_size, not_after=now+args.days*86400)
     elif args.command == 'revoke':

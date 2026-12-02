@@ -34,21 +34,21 @@ class PublisherTests(unittest.TestCase):
     def release(self, build, *extra):
         self.run_publisher('release', '--build', build, '--exe', str(self.exe), *extra)
 
-    def test_new_release_automatically_revokes_old_build_without_flag(self):
+    def test_new_release_preserves_old_build_without_explicit_revocation(self):
         previous = publisher.read_policy(self.key)
         self.release('latest')
         policy = publisher.read_policy(self.key)  # Also verifies the signature.
         self.assertEqual(policy['serial'], previous['serial']+1)
-        self.assertEqual(policy['builds']['older']['state'], 'revoked')
+        self.assertEqual(policy['builds']['older']['state'], 'active')
         self.assertEqual(policy['builds']['latest']['state'], 'active')
-        self.assertEqual([b for b,e in policy['builds'].items() if e['state']=='active'], ['latest'])
+        self.assertEqual({b for b,e in policy['builds'].items() if e['state']=='active'}, {'older', 'latest'})
 
-    def test_releasing_latest_again_keeps_only_latest_active(self):
+    def test_releasing_latest_again_preserves_previous_authorization(self):
         self.release('latest')
         self.release('latest', '--days', '10')
         policy = publisher.read_policy(self.key)
         self.assertEqual(policy['builds']['latest']['not_after'], 1800000000+10*86400)
-        self.assertEqual(policy['builds']['older']['state'], 'revoked')
+        self.assertEqual(policy['builds']['older']['state'], 'active')
 
     def test_failed_release_does_not_revoke_existing_build(self):
         original = self.manifest.read_bytes()
@@ -59,7 +59,7 @@ class PublisherTests(unittest.TestCase):
         self.assertEqual(publisher.read_policy(self.key)['builds']['older']['state'], 'active')
 
     def test_revoked_build_cannot_be_reactivated(self):
-        self.release('latest')
+        self.release('latest', '--retire-others')
         original = self.manifest.read_bytes()
         with self.assertRaises(SystemExit):
             self.release('older')

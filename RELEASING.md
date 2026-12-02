@@ -1,12 +1,12 @@
 # 发布校验清单
 
-发布新版时，`publisher.py release` **自动吊销其他已登记构建**，只保留本次发布的构建为 `active`。不需要额外填写 `--retire-others`；旧命令带这个参数仍可使用。
+发布新版时，`publisher.py release` **保留其他已登记构建的授权**。只有发布者明确要求吊销旧版时，才能使用 `--retire-others` 或 `revoke`。2026-12-03 修复版按发布者要求暂时禁用启动联网校验；不要因此修改现有版本的有效状态。
 
 1. 先完成 EXE 打包和测试，使用新的、唯一的构建号。
 2. 运行 `python publisher.py release --build <完整构建号> --exe <最终EXE路径> --days 30`。
-3. 检查 `policy/manifest-readable.json` 中只有新版为 `active`，哈希和文件大小与最终 EXE 一致。
+3. 检查新版哈希和文件大小与最终 EXE 一致，旧版授权状态保持不变；仅在明确要求吊销时检查吊销结果。
 4. 一并提交并推送 `policy/manifest.json` 与 `policy/manifest-readable.json`。
-5. 从 GitHub 重新读取签名清单，确认新版通过、旧版返回已吊销，再分发新版。
+5. 从 GitHub 重新读取签名清单，确认新版及保留的旧版仍通过；明确吊销的版本才应被拒绝。
 
 推送后还应刷新两个备用来源的清单缓存，再逐个验签并核对序号。以下请求仅清理本仓库公开清单的 CDN 缓存，不删除仓库文件：
 
