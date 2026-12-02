@@ -8,6 +8,15 @@
 4. 一并提交并推送 `policy/manifest.json` 与 `policy/manifest-readable.json`。
 5. 从 GitHub 重新读取签名清单，确认新版通过、旧版返回已吊销，再分发新版。
 
+推送后还应刷新两个备用来源的清单缓存，再逐个验签并核对序号。以下请求仅清理本仓库公开清单的 CDN 缓存，不删除仓库文件：
+
+```powershell
+curl.exe --fail --silent --show-error "https://purge.jsdelivr.net/gh/pufferpan/vertexviewerupdateserver@main/policy/manifest.json"
+curl.exe --fail --silent --show-error -X PURGE "https://fastly.jsdelivr.net/gh/pufferpan/vertexviewerupdateserver@main/policy/manifest.json"
+```
+
+不能只凭刷新接口返回成功就宣布完成：还要重新读取 GitHub Raw、GitHub API、cdn.jsdelivr.net 和 fastly.jsdelivr.net，确认实际取得的是新清单。GitHub Raw 缓存也可能短暂延迟，等待同步后再完成发布验证。
+
 仅修正旧版授权时，可以运行 `python publisher.py revoke --build <旧构建号>`，重新签名后同样提交两个清单文件。失败的发布不会修改已有清单；已吊销构建不能重新激活，相同构建号不能换用不同的 EXE。
 
 用户重新启动时才检查新清单。已运行的程序没有心跳检查。未内置联网校验的更早版本不受此仓库控制。GitHub/CDN 的旧缓存仍可能短暂返回历史清单，应以客户端实际读取到的已验证清单序号为准。
