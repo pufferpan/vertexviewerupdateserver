@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "project": "VertexViewer",
+  "serial": 1,
+  "builds": {
+    "1.0+2026-12-02.selection-camera.1": {
+      "state": "active",
+      "sha256": "f3985e43d571c169a7e0f1f57a6015c8e6e12a66f52b8d485ae6ab73dc20b436",
+      "size": 163245374,
+      "not_after": 1798795198
+    }
+  },
+  "issued_at": 1796203198,
+  "valid_until": 1803979198
+}
