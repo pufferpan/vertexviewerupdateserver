@@ -1,15 +1,21 @@
 {
-  "format": 1,
-  "project": "VertexViewer",
-  "serial": 1,
   "builds": {
     "1.0+2026-12-02.selection-camera.1": {
-      "state": "active",
+      "not_after": 1798795198,
       "sha256": "f3985e43d571c169a7e0f1f57a6015c8e6e12a66f52b8d485ae6ab73dc20b436",
       "size": 163245374,
-      "not_after": 1798795198
+      "state": "revoked"
+    },
+    "1.0+2026-12-02.selection-camera.2": {
+      "state": "active",
+      "sha256": "bf2ca955d5dcb8ff05625aedbaebda4685a41da56f4b7462660a2edcae1b5f45",
+      "size": 163444474,
+      "not_after": 1798815900
     }
   },
-  "issued_at": 1796203198,
-  "valid_until": 1803979198
+  "format": 1,
+  "issued_at": 1796223900,
+  "project": "VertexViewer",
+  "serial": 2,
+  "valid_until": 1803999900
 }
