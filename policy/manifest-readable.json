@@ -7,15 +7,21 @@
       "state": "revoked"
     },
     "1.0+2026-12-02.selection-camera.2": {
-      "state": "active",
+      "not_after": 1798815900,
       "sha256": "bf2ca955d5dcb8ff05625aedbaebda4685a41da56f4b7462660a2edcae1b5f45",
       "size": 163444474,
-      "not_after": 1798815900
+      "state": "active"
+    },
+    "1.0+2026-12-02.credits.1": {
+      "state": "active",
+      "sha256": "d5000c611a9161a4ef96fae6624663725120721526b2b69ca316bb1022475fb3",
+      "size": 163445896,
+      "not_after": 1798817518
     }
   },
   "format": 1,
-  "issued_at": 1796223900,
+  "issued_at": 1796225518,
   "project": "VertexViewer",
-  "serial": 2,
-  "valid_until": 1803999900
+  "serial": 3,
+  "valid_until": 1804001518
 }
