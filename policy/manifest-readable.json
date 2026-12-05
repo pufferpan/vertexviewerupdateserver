@@ -1,9 +1,33 @@
 {
   "builds": {
+    "1.0+2026-11-29.poker-suits.1": {
+      "not_after": 1796468000,
+      "sha256": "720b776974d19453822c24660313c4368ac3e913e98a3bc470441d256a4fadeb",
+      "size": 159497912,
+      "state": "revoked"
+    },
+    "1.0+2026-11-30.stock-shell.1": {
+      "not_after": 1796468000,
+      "sha256": "753c1e343985b51afb58c1f5c6c45fcd90f5d1303b5fdff297697d9fe744cc06",
+      "size": 159518131,
+      "state": "revoked"
+    },
+    "1.0+2026-12-01.loadout-vrm.1": {
+      "not_after": 1796468000,
+      "sha256": "9351c0557c126de10d8def69c136368d1b23946132b114490f58334d3776d999",
+      "size": 159540797,
+      "state": "revoked"
+    },
     "1.0+2026-12-02.credits.1": {
       "not_after": 1798817518,
       "sha256": "d5000c611a9161a4ef96fae6624663725120721526b2b69ca316bb1022475fb3",
       "size": 163445896,
+      "state": "revoked"
+    },
+    "1.0+2026-12-02.pearl-live.1": {
+      "not_after": 1796468000,
+      "sha256": "8895858d861a30b65bf35b20061cd1380a6b6f25d594a93ae2b0070034917b94",
+      "size": 159556783,
       "state": "revoked"
     },
     "1.0+2026-12-02.selection-camera.1": {
@@ -18,22 +42,16 @@
       "size": 163444474,
       "state": "revoked"
     },
+    "1.0+2026-12-02.selection-grips.1": {
+      "not_after": 1796468000,
+      "sha256": "cfaec7b79105fcec6cd320caebe96863ae193d408a4f01a318f5681749e00b7d",
+      "size": 159574443,
+      "state": "revoked"
+    },
     "1.0+2026-12-03.all-skins.1": {
       "not_after": 1796468000,
       "sha256": "ea1ec0adf5f26eea290b868992b9e646511c5da55c4e31415bfa15fa15f86235",
       "size": 163479364,
-      "state": "revoked"
-    },
-    "1.0+2026-12-04.attachments-fbx.1": {
-      "not_after": 1796468000,
-      "sha256": "3d6f13849f17519e9bf83c9a31096ddfe5ec42ee47e32fc0236038e6d118c0ab",
-      "size": 223403699,
-      "state": "revoked"
-    },
-    "1.0+2026-12-05.brick-visibility.1": {
-      "not_after": 1796468000,
-      "sha256": "7f5438b4da59b43bef4a56fdf70d7ac6c1bfadcd17b8648631f71eadc845b72d",
-      "size": 223419119,
       "state": "revoked"
     },
     "1.0+2026-12-03.characters-speed.1": {
@@ -42,16 +60,94 @@
       "size": 163490202,
       "state": "revoked"
     },
-    "1.0+2026-12-05.content-launcher.1": {
+    "1.0+2026-12-03.mp7-assembly.1": {
       "not_after": 1796468000,
-      "sha256": "36caedb3825e9b45fdc72965e9447191dbf83230f4a80b03a16b6fb925d524c6",
-      "size": 223480103,
+      "sha256": "1f8fa68045476f727395123229dc6d8ffb317396dc842cdd9184bffa16dd57c9",
+      "size": 163479963,
+      "state": "revoked"
+    },
+    "1.0+2026-12-03.skin-link.1": {
+      "not_after": 1796468000,
+      "sha256": "057426c3110cb851c04e78b5340f96a392bff2436de092f24b327845f107f156",
+      "size": 163474251,
+      "state": "revoked"
+    },
+    "1.0+2026-12-03.tutorial-wizard.1": {
+      "not_after": 1796468000,
+      "sha256": "1ab053d46e433f077a590d31086409c8bf781c269c41c133845f17b878ec9b2f",
+      "size": 168931019,
+      "state": "revoked"
+    },
+    "1.0+2026-12-03.workbench.1": {
+      "not_after": 1796468000,
+      "sha256": "9c200dab60f3d27a662226da9d19818b4e1c06e5fd20c1ec48bcafddea005dcf",
+      "size": 163461616,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.attachments-fbx.1": {
+      "not_after": 1796468000,
+      "sha256": "3d6f13849f17519e9bf83c9a31096ddfe5ec42ee47e32fc0236038e6d118c0ab",
+      "size": 223403699,
       "state": "revoked"
     },
     "1.0+2026-12-04.crystal-guide.1": {
       "not_after": 1796468000,
       "sha256": "909f9b656e2d49992ce9b6fc3600efb1e1ff613222983943c817c90f965c892f",
       "size": 205003733,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.mobile-bench.1": {
+      "not_after": 1796468000,
+      "sha256": "734866a25bab03071f752938bebc31a6fa787e1630e38ca573b670ac2d836190",
+      "size": 223374498,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.native-guns.1": {
+      "not_after": 1796468000,
+      "sha256": "8ed3bb899014fd15779310a49fc948fcda521040a00ff31cead26e0fc80cf3bf",
+      "size": 223335191,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.native-guns.2": {
+      "not_after": 1796468000,
+      "sha256": "8cc8482125a5afed51a620f822241afe483d50584fd34695a07ca83fb32bada6",
+      "size": 223343282,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.repair-video.1": {
+      "not_after": 1796468000,
+      "sha256": "868882d9a1583ea577bae0d6e06093162c149584adfd3459f8b21d372baa5860",
+      "size": 204978946,
+      "state": "revoked"
+    },
+    "1.0+2026-12-04.slide-guide.1": {
+      "not_after": 1796468000,
+      "sha256": "68c39700348e0b103cf473d35e89381b623fd27a9d54f1c86744a870e85b6951",
+      "size": 205015401,
+      "state": "revoked"
+    },
+    "1.0+2026-12-05.brick-visibility.1": {
+      "not_after": 1796468000,
+      "sha256": "7f5438b4da59b43bef4a56fdf70d7ac6c1bfadcd17b8648631f71eadc845b72d",
+      "size": 223419119,
+      "state": "revoked"
+    },
+    "1.0+2026-12-05.content-launcher.1": {
+      "not_after": 1796468000,
+      "sha256": "36caedb3825e9b45fdc72965e9447191dbf83230f4a80b03a16b6fb925d524c6",
+      "size": 223480103,
+      "state": "revoked"
+    },
+    "1.0+2026-12-05.content-launcher.2": {
+      "not_after": 1796468000,
+      "sha256": "f67037782f5c0fb5681a4826595b18fed36c5cddffd13adf2ff04c18f10c91d6",
+      "size": 223501122,
+      "state": "revoked"
+    },
+    "1.0+2026-12-05.content-launcher.3": {
+      "not_after": 1799060000,
+      "sha256": "fd88d518a6321bcf2fa0ce7e42ccbf12ea0ec52ffdd429e98afe268d6d140b5e",
+      "size": 223501863,
       "state": "revoked"
     },
     "1.0+2026-12-05.index-recovery.1": {
@@ -72,112 +168,22 @@
       "size": 223477056,
       "state": "revoked"
     },
-    "1.0+2026-12-01.loadout-vrm.1": {
-      "not_after": 1796468000,
-      "sha256": "9351c0557c126de10d8def69c136368d1b23946132b114490f58334d3776d999",
-      "size": 159540797,
-      "state": "revoked"
-    },
-    "1.0+2026-12-04.mobile-bench.1": {
-      "not_after": 1796468000,
-      "sha256": "734866a25bab03071f752938bebc31a6fa787e1630e38ca573b670ac2d836190",
-      "size": 223374498,
-      "state": "revoked"
-    },
-    "1.0+2026-12-03.mp7-assembly.1": {
-      "not_after": 1796468000,
-      "sha256": "1f8fa68045476f727395123229dc6d8ffb317396dc842cdd9184bffa16dd57c9",
-      "size": 163479963,
-      "state": "revoked"
-    },
-    "1.0+2026-12-04.native-guns.1": {
-      "not_after": 1796468000,
-      "sha256": "8ed3bb899014fd15779310a49fc948fcda521040a00ff31cead26e0fc80cf3bf",
-      "size": 223335191,
-      "state": "revoked"
-    },
-    "1.0+2026-12-04.native-guns.2": {
-      "not_after": 1796468000,
-      "sha256": "8cc8482125a5afed51a620f822241afe483d50584fd34695a07ca83fb32bada6",
-      "size": 223343282,
-      "state": "revoked"
-    },
-    "1.0+2026-12-02.pearl-live.1": {
-      "not_after": 1796468000,
-      "sha256": "8895858d861a30b65bf35b20061cd1380a6b6f25d594a93ae2b0070034917b94",
-      "size": 159556783,
-      "state": "revoked"
-    },
-    "1.0+2026-11-29.poker-suits.1": {
-      "not_after": 1796468000,
-      "sha256": "720b776974d19453822c24660313c4368ac3e913e98a3bc470441d256a4fadeb",
-      "size": 159497912,
-      "state": "revoked"
-    },
     "1.0+2026-12-05.props-axis.1": {
       "not_after": 1796468000,
       "sha256": "9e3ab22340f89eccb3da254af0fff55c79ff16a292f7a43913d391996bed9e8a",
       "size": 223433156,
       "state": "revoked"
     },
-    "1.0+2026-12-04.repair-video.1": {
-      "not_after": 1796468000,
-      "sha256": "868882d9a1583ea577bae0d6e06093162c149584adfd3459f8b21d372baa5860",
-      "size": 204978946,
-      "state": "revoked"
-    },
-    "1.0+2026-12-02.selection-grips.1": {
-      "not_after": 1796468000,
-      "sha256": "cfaec7b79105fcec6cd320caebe96863ae193d408a4f01a318f5681749e00b7d",
-      "size": 159574443,
-      "state": "revoked"
-    },
-    "1.0+2026-12-03.skin-link.1": {
-      "not_after": 1796468000,
-      "sha256": "057426c3110cb851c04e78b5340f96a392bff2436de092f24b327845f107f156",
-      "size": 163474251,
-      "state": "revoked"
-    },
-    "1.0+2026-12-04.slide-guide.1": {
-      "not_after": 1796468000,
-      "sha256": "68c39700348e0b103cf473d35e89381b623fd27a9d54f1c86744a870e85b6951",
-      "size": 205015401,
-      "state": "revoked"
-    },
-    "1.0+2026-11-30.stock-shell.1": {
-      "not_after": 1796468000,
-      "sha256": "753c1e343985b51afb58c1f5c6c45fcd90f5d1303b5fdff297697d9fe744cc06",
-      "size": 159518131,
-      "state": "revoked"
-    },
-    "1.0+2026-12-03.tutorial-wizard.1": {
-      "not_after": 1796468000,
-      "sha256": "1ab053d46e433f077a590d31086409c8bf781c269c41c133845f17b878ec9b2f",
-      "size": 168931019,
-      "state": "revoked"
-    },
-    "1.0+2026-12-05.content-launcher.2": {
-      "not_after": 1796468000,
-      "sha256": "f67037782f5c0fb5681a4826595b18fed36c5cddffd13adf2ff04c18f10c91d6",
-      "size": 223501122,
-      "state": "revoked"
-    },
-    "1.0+2026-12-03.workbench.1": {
-      "not_after": 1796468000,
-      "sha256": "9c200dab60f3d27a662226da9d19818b4e1c06e5fd20c1ec48bcafddea005dcf",
-      "size": 163461616,
-      "state": "revoked"
-    },
-    "1.0+2026-12-05.content-launcher.3": {
+    "1.0+2026-12-05.content-launcher.4": {
       "state": "active",
-      "sha256": "fd88d518a6321bcf2fa0ce7e42ccbf12ea0ec52ffdd429e98afe268d6d140b5e",
-      "size": 223501863,
-      "not_after": 1799060000
+      "sha256": "bf201792f3814d843affa3d19ef3995d10219d73402ed3875001dfad3f7f44fe",
+      "size": 223501832,
+      "not_after": 1799060795
     }
   },
   "format": 1,
-  "issued_at": 1796468000,
+  "issued_at": 1796468795,
   "project": "VertexViewer",
-  "serial": 5,
-  "valid_until": 1804244000
+  "serial": 6,
+  "valid_until": 1804244795
 }
