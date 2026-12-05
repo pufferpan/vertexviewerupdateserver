@@ -150,6 +150,12 @@
       "size": 223501863,
       "state": "revoked"
     },
+    "1.0+2026-12-05.content-launcher.4": {
+      "not_after": 1799060795,
+      "sha256": "bf201792f3814d843affa3d19ef3995d10219d73402ed3875001dfad3f7f44fe",
+      "size": 223501832,
+      "state": "active"
+    },
     "1.0+2026-12-05.index-recovery.1": {
       "not_after": 1796468000,
       "sha256": "316474891740a64c167badeb77cbd995f819754795530b0050c78f73d903643d",
@@ -174,16 +180,16 @@
       "size": 223433156,
       "state": "revoked"
     },
-    "1.0+2026-12-05.content-launcher.4": {
+    "1.0+2026-12-05.africa-inspect.1": {
       "state": "active",
-      "sha256": "bf201792f3814d843affa3d19ef3995d10219d73402ed3875001dfad3f7f44fe",
-      "size": 223501832,
-      "not_after": 1799060795
+      "sha256": "99fa28d939e5dd07fd0f515ea771d1dea557d38d9bdfcc0eb3796669b7122db6",
+      "size": 223500538,
+      "not_after": 1799068061
     }
   },
   "format": 1,
-  "issued_at": 1796468795,
+  "issued_at": 1796476061,
   "project": "VertexViewer",
-  "serial": 6,
-  "valid_until": 1804244795
+  "serial": 7,
+  "valid_until": 1804252061
 }
