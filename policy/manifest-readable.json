@@ -126,6 +126,12 @@
       "size": 205015401,
       "state": "revoked"
     },
+    "1.0+2026-12-05.africa-inspect.1": {
+      "not_after": 1799068061,
+      "sha256": "99fa28d939e5dd07fd0f515ea771d1dea557d38d9bdfcc0eb3796669b7122db6",
+      "size": 223500538,
+      "state": "active"
+    },
     "1.0+2026-12-05.brick-visibility.1": {
       "not_after": 1796468000,
       "sha256": "7f5438b4da59b43bef4a56fdf70d7ac6c1bfadcd17b8648631f71eadc845b72d",
@@ -154,7 +160,7 @@
       "not_after": 1799060795,
       "sha256": "bf201792f3814d843affa3d19ef3995d10219d73402ed3875001dfad3f7f44fe",
       "size": 223501832,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-05.index-recovery.1": {
       "not_after": 1796468000,
@@ -179,17 +185,11 @@
       "sha256": "9e3ab22340f89eccb3da254af0fff55c79ff16a292f7a43913d391996bed9e8a",
       "size": 223433156,
       "state": "revoked"
-    },
-    "1.0+2026-12-05.africa-inspect.1": {
-      "state": "active",
-      "sha256": "99fa28d939e5dd07fd0f515ea771d1dea557d38d9bdfcc0eb3796669b7122db6",
-      "size": 223500538,
-      "not_after": 1799068061
     }
   },
   "format": 1,
-  "issued_at": 1796476061,
+  "issued_at": 1796476726,
   "project": "VertexViewer",
-  "serial": 7,
-  "valid_until": 1804252061
+  "serial": 8,
+  "valid_until": 1804252726
 }
