@@ -185,11 +185,17 @@
       "sha256": "9e3ab22340f89eccb3da254af0fff55c79ff16a292f7a43913d391996bed9e8a",
       "size": 223433156,
       "state": "revoked"
+    },
+    "1.0+2026-12-06.batch-export-click.1": {
+      "state": "active",
+      "sha256": "2850a6d13d5dba7d6810f32fe8f29ada1c09f432c4263efc093799b11c9f564e",
+      "size": 223500497,
+      "not_after": 1799112566
     }
   },
   "format": 1,
-  "issued_at": 1796476726,
+  "issued_at": 1796520566,
   "project": "VertexViewer",
-  "serial": 8,
-  "valid_until": 1804252726
+  "serial": 9,
+  "valid_until": 1804296566
 }
