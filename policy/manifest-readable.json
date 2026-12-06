@@ -130,7 +130,7 @@
       "not_after": 1799068061,
       "sha256": "99fa28d939e5dd07fd0f515ea771d1dea557d38d9bdfcc0eb3796669b7122db6",
       "size": 223500538,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-05.brick-visibility.1": {
       "not_after": 1796468000,
@@ -187,15 +187,15 @@
       "state": "revoked"
     },
     "1.0+2026-12-06.batch-export-click.1": {
-      "state": "active",
+      "not_after": 1799112566,
       "sha256": "2850a6d13d5dba7d6810f32fe8f29ada1c09f432c4263efc093799b11c9f564e",
       "size": 223500497,
-      "not_after": 1799112566
+      "state": "active"
     }
   },
   "format": 1,
-  "issued_at": 1796520566,
+  "issued_at": 1796520800,
   "project": "VertexViewer",
-  "serial": 9,
-  "valid_until": 1804296566
+  "serial": 10,
+  "valid_until": 1804296800
 }
