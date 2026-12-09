@@ -190,12 +190,12 @@
       "not_after": 1799112566,
       "sha256": "2850a6d13d5dba7d6810f32fe8f29ada1c09f432c4263efc093799b11c9f564e",
       "size": 223500497,
-      "state": "active"
+      "state": "revoked"
     }
   },
   "format": 1,
-  "issued_at": 1796520800,
+  "issued_at": 1796821293,
   "project": "VertexViewer",
-  "serial": 10,
-  "valid_until": 1804296800
+  "serial": 11,
+  "valid_until": 1804597293
 }
