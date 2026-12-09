@@ -191,11 +191,17 @@
       "sha256": "2850a6d13d5dba7d6810f32fe8f29ada1c09f432c4263efc093799b11c9f564e",
       "size": 223500497,
       "state": "revoked"
+    },
+    "1.0+2026-12-09.csv-repairs.7-user-experience-online": {
+      "state": "active",
+      "sha256": "1c4155b597d8fd44243382282bb0a4bf622edd62eca1bb0f6607e33e18aa12a5",
+      "size": 226015267,
+      "not_after": 1799421873
     }
   },
   "format": 1,
-  "issued_at": 1796821293,
+  "issued_at": 1796829873,
   "project": "VertexViewer",
-  "serial": 11,
-  "valid_until": 1804597293
+  "serial": 12,
+  "valid_until": 1804605873
 }
