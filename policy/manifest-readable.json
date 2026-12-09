@@ -193,15 +193,21 @@
       "state": "revoked"
     },
     "1.0+2026-12-09.csv-repairs.7-user-experience-online": {
-      "state": "active",
+      "not_after": 1799421873,
       "sha256": "1c4155b597d8fd44243382282bb0a4bf622edd62eca1bb0f6607e33e18aa12a5",
       "size": 226015267,
-      "not_after": 1799421873
+      "state": "revoked"
+    },
+    "1.0+2026-12-10.arg-recovery.1-online": {
+      "state": "active",
+      "sha256": "3da821ba09333efc4f918b4ff03b9561292f3a69d22ac520ed5550200a7a55fa",
+      "size": 232542859,
+      "not_after": 1799440208
     }
   },
   "format": 1,
-  "issued_at": 1796829873,
+  "issued_at": 1796848208,
   "project": "VertexViewer",
-  "serial": 12,
-  "valid_until": 1804605873
+  "serial": 13,
+  "valid_until": 1804624208
 }
