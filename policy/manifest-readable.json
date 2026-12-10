@@ -217,15 +217,15 @@
       "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.5-online": {
-      "state": "active",
+      "not_after": 1799457201,
       "sha256": "5a587132c636604fd720d0df845e8f7a040c0a1e2dc654bc82f190fab1f38e64",
       "size": 237436879,
-      "not_after": 1799457201
+      "state": "revoked"
     }
   },
   "format": 1,
-  "issued_at": 1796865201,
+  "issued_at": 1796865325,
   "project": "VertexViewer",
-  "serial": 19,
-  "valid_until": 1804641201
+  "serial": 20,
+  "valid_until": 1804641325
 }
