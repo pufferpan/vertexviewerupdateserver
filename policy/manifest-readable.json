@@ -223,15 +223,21 @@
       "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.7-splash-f8": {
-      "state": "active",
+      "not_after": 1799483641,
       "sha256": "2519a8eedf7b54924ed9ce632121ec56998d7aafa8a1a547e65db731906cc87f",
       "size": 237499474,
-      "not_after": 1799483641
+      "state": "active"
+    },
+    "1.0+2026-12-10.arg-recovery.9-safe-shell": {
+      "state": "active",
+      "sha256": "b1c9821a4690830134912d9c88fa819fd0e83166834889695731ef41eb254815",
+      "size": 235049236,
+      "not_after": 1799502361
     }
   },
   "format": 1,
-  "issued_at": 1796891641,
+  "issued_at": 1796910361,
   "project": "VertexViewer",
-  "serial": 21,
-  "valid_until": 1804667641
+  "serial": 22,
+  "valid_until": 1804686361
 }
