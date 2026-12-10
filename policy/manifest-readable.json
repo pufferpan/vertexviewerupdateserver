@@ -229,15 +229,21 @@
       "state": "active"
     },
     "1.0+2026-12-10.arg-recovery.9-safe-shell": {
-      "state": "active",
+      "not_after": 1799502361,
       "sha256": "b1c9821a4690830134912d9c88fa819fd0e83166834889695731ef41eb254815",
       "size": 235049236,
-      "not_after": 1799502361
+      "state": "active"
+    },
+    "1.0+2026-12-10.arg-recovery.10-zh-preview": {
+      "state": "active",
+      "sha256": "65d281dd421c6345ff18cdd774806a33446c94d3066b17a863de79125e3808b9",
+      "size": 235073795,
+      "not_after": 1799504921
     }
   },
   "format": 1,
-  "issued_at": 1796910361,
+  "issued_at": 1796912921,
   "project": "VertexViewer",
-  "serial": 22,
-  "valid_until": 1804686361
+  "serial": 23,
+  "valid_until": 1804688921
 }
