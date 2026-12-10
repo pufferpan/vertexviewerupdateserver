@@ -221,11 +221,17 @@
       "sha256": "5a587132c636604fd720d0df845e8f7a040c0a1e2dc654bc82f190fab1f38e64",
       "size": 237436879,
       "state": "revoked"
+    },
+    "1.0+2026-12-10.arg-recovery.7-splash-f8": {
+      "state": "active",
+      "sha256": "2519a8eedf7b54924ed9ce632121ec56998d7aafa8a1a547e65db731906cc87f",
+      "size": 237499474,
+      "not_after": 1799483641
     }
   },
   "format": 1,
-  "issued_at": 1796865325,
+  "issued_at": 1796891641,
   "project": "VertexViewer",
-  "serial": 20,
-  "valid_until": 1804641325
+  "serial": 21,
+  "valid_until": 1804667641
 }
