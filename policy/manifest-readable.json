@@ -210,6 +210,12 @@
       "size": 235073795,
       "state": "active"
     },
+    "1.0+2026-12-10.arg-recovery.11-echo": {
+      "not_after": 1799507911,
+      "sha256": "65b13042c2ccddc741021fef0a93f9c81f1f0f42495529ef3d6461b7b63456fa",
+      "size": 235095010,
+      "state": "active"
+    },
     "1.0+2026-12-10.arg-recovery.2-online": {
       "not_after": 1799447086,
       "sha256": "ffd0a73bbc2d8e7a09992cad7b908eb6bfcf21d67f9323e532590a2bd5630839",
@@ -240,16 +246,16 @@
       "size": 235049236,
       "state": "active"
     },
-    "1.0+2026-12-10.arg-recovery.11-echo": {
+    "1.0+2026-12-10.arg-recovery.12-echo": {
       "state": "active",
-      "sha256": "65b13042c2ccddc741021fef0a93f9c81f1f0f42495529ef3d6461b7b63456fa",
-      "size": 235095010,
-      "not_after": 1799507911
+      "sha256": "ff50935b2a90ec2742bcadf353ba413f2f599f620a0d49edb0cf10e3118f874c",
+      "size": 235095703,
+      "not_after": 1799508663
     }
   },
   "format": 1,
-  "issued_at": 1796915911,
+  "issued_at": 1796916663,
   "project": "VertexViewer",
-  "serial": 24,
-  "valid_until": 1804691911
+  "serial": 25,
+  "valid_until": 1804692663
 }
