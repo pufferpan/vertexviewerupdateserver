@@ -277,15 +277,21 @@
       "state": "active"
     },
     "1.0+2026-12-11.arg-recovery.19-print-upload": {
-      "state": "active",
+      "not_after": 1799597213,
       "sha256": "f312f960695009c2868dcf331af0d78a2de76d57e461fcfa614478b139e1f22f",
       "size": 235219213,
-      "not_after": 1799597213
+      "state": "active"
+    },
+    "1.0+2026-12-12.arg-recovery.21-print-solid": {
+      "state": "active",
+      "sha256": "d59e65b9c274f84ae4c8b9c4e0a020d5e895a0f9b70a0c9b208024fedd2d1118",
+      "size": 252754751,
+      "not_after": 1799605249
     }
   },
   "format": 1,
-  "issued_at": 1797005213,
+  "issued_at": 1797013249,
   "project": "VertexViewer",
-  "serial": 30,
-  "valid_until": 1804781213
+  "serial": 31,
+  "valid_until": 1804789249
 }
