@@ -208,19 +208,19 @@
       "not_after": 1799504921,
       "sha256": "65d281dd421c6345ff18cdd774806a33446c94d3066b17a863de79125e3808b9",
       "size": 235073795,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.11-echo": {
       "not_after": 1799507911,
       "sha256": "65b13042c2ccddc741021fef0a93f9c81f1f0f42495529ef3d6461b7b63456fa",
       "size": 235095010,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.12-echo": {
       "not_after": 1799508663,
       "sha256": "ff50935b2a90ec2742bcadf353ba413f2f599f620a0d49edb0cf10e3118f874c",
       "size": 235095703,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.2-online": {
       "not_after": 1799447086,
@@ -244,36 +244,42 @@
       "not_after": 1799483641,
       "sha256": "2519a8eedf7b54924ed9ce632121ec56998d7aafa8a1a547e65db731906cc87f",
       "size": 237499474,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-10.arg-recovery.9-safe-shell": {
       "not_after": 1799502361,
       "sha256": "b1c9821a4690830134912d9c88fa819fd0e83166834889695731ef41eb254815",
       "size": 235049236,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-11.arg-recovery.14-cmd": {
       "not_after": 1799513048,
       "sha256": "261dcda190388c4542b4a50a92d5eee658a0f4fba71840f5f60a0efd31e837a8",
       "size": 235129805,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-11.arg-recovery.15-ai": {
       "not_after": 1799581884,
       "sha256": "901fd8a2ec0f7d5fa5db03a65db8222224b077166ceb56637d089043aefb816f",
       "size": 235162963,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-11.arg-recovery.16-chamber": {
-      "state": "active",
+      "not_after": 1799588436,
       "sha256": "38954df5696f677c4f08db177f5ba5850c141e8e58f3b552c77890d1bf87ee8d",
       "size": 235171246,
-      "not_after": 1799588436
+      "state": "revoked"
+    },
+    "1.0+2026-12-11.arg-recovery.17-feedback-print": {
+      "state": "active",
+      "sha256": "0f1cb3aefb238894ddd36da305ec1a1f01736c4b9ff5f9caf5687d3c804288f6",
+      "size": 235217051,
+      "not_after": 1799595640
     }
   },
   "format": 1,
-  "issued_at": 1796996436,
+  "issued_at": 1797003640,
   "project": "VertexViewer",
-  "serial": 28,
-  "valid_until": 1804772436
+  "serial": 29,
+  "valid_until": 1804779640
 }
