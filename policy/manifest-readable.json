@@ -301,15 +301,21 @@
       "state": "active"
     },
     "1.0+2026-12-15.feedback-50-54.single.1": {
-      "state": "active",
+      "not_after": 1799900154,
       "sha256": "731b17407067b32f2901e9b08db4e28cbde4b703033a68cc5aa292f5e1e6651e",
       "size": 283733199,
-      "not_after": 1799900154
+      "state": "active"
+    },
+    "1.0+2026-12-15.npc-mcp.1": {
+      "state": "active",
+      "sha256": "485b6e4cf9687f74bf05cf41c6b99f5a21595134b7c7e2138f9aaf8bb2ba6f74",
+      "size": 283745806,
+      "not_after": 1799917504
     }
   },
   "format": 1,
-  "issued_at": 1797308154,
+  "issued_at": 1797325504,
   "project": "VertexViewer",
-  "serial": 34,
-  "valid_until": 1805084154
+  "serial": 35,
+  "valid_until": 1805101504
 }
