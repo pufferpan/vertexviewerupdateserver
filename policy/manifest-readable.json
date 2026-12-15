@@ -274,54 +274,60 @@
       "not_after": 1799595640,
       "sha256": "0f1cb3aefb238894ddd36da305ec1a1f01736c4b9ff5f9caf5687d3c804288f6",
       "size": 235217051,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-11.arg-recovery.19-print-upload": {
       "not_after": 1799597213,
       "sha256": "f312f960695009c2868dcf331af0d78a2de76d57e461fcfa614478b139e1f22f",
       "size": 235219213,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-12.arg-recovery.21-print-solid": {
       "not_after": 1799605249,
       "sha256": "d59e65b9c274f84ae4c8b9c4e0a020d5e895a0f9b70a0c9b208024fedd2d1118",
       "size": 252754751,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-12.arg-recovery.22-print-deps": {
       "not_after": 1799626810,
       "sha256": "8bfc77f1313ee9c68ad6985a00f525bbf729d5bb02d25f0b80a7d3f6f4e1e42b",
       "size": 284130746,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-14.feedback-50-54.1": {
       "not_after": 1799854147,
       "sha256": "79f0a5eead43a65372d2c65ea02af5eaa80753cc6394f27c5e30a91d83fed6cc",
       "size": 21964793,
-      "state": "active"
+      "state": "revoked"
+    },
+    "1.0+2026-12-15.death-boxes.1": {
+      "not_after": 1799920918,
+      "sha256": "d7148387cfc948ecb636a0179a4f256d5970dc21c98b685739b705c460ac562b",
+      "size": 283746792,
+      "state": "revoked"
     },
     "1.0+2026-12-15.feedback-50-54.single.1": {
       "not_after": 1799900154,
       "sha256": "731b17407067b32f2901e9b08db4e28cbde4b703033a68cc5aa292f5e1e6651e",
       "size": 283733199,
-      "state": "active"
+      "state": "revoked"
     },
     "1.0+2026-12-15.npc-mcp.1": {
       "not_after": 1799917504,
       "sha256": "485b6e4cf9687f74bf05cf41c6b99f5a21595134b7c7e2138f9aaf8bb2ba6f74",
       "size": 283745806,
-      "state": "active"
+      "state": "revoked"
     },
-    "1.0+2026-12-15.death-boxes.1": {
+    "1.0+2026-12-15.npc-actions.1": {
       "state": "active",
-      "sha256": "d7148387cfc948ecb636a0179a4f256d5970dc21c98b685739b705c460ac562b",
-      "size": 283746792,
-      "not_after": 1799920918
+      "sha256": "18e366a71cb0ecb357ffe364e5e55272c7634efd148634d7da2278d5c4b791e0",
+      "size": 283796208,
+      "not_after": 1799930273
     }
   },
   "format": 1,
-  "issued_at": 1797328918,
+  "issued_at": 1797338273,
   "project": "VertexViewer",
-  "serial": 36,
-  "valid_until": 1805104918
+  "serial": 37,
+  "valid_until": 1805114273
 }
