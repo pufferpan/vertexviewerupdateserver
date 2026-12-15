@@ -307,15 +307,21 @@
       "state": "active"
     },
     "1.0+2026-12-15.npc-mcp.1": {
-      "state": "active",
+      "not_after": 1799917504,
       "sha256": "485b6e4cf9687f74bf05cf41c6b99f5a21595134b7c7e2138f9aaf8bb2ba6f74",
       "size": 283745806,
-      "not_after": 1799917504
+      "state": "active"
+    },
+    "1.0+2026-12-15.death-boxes.1": {
+      "state": "active",
+      "sha256": "d7148387cfc948ecb636a0179a4f256d5970dc21c98b685739b705c460ac562b",
+      "size": 283746792,
+      "not_after": 1799920918
     }
   },
   "format": 1,
-  "issued_at": 1797325504,
+  "issued_at": 1797328918,
   "project": "VertexViewer",
-  "serial": 35,
-  "valid_until": 1805101504
+  "serial": 36,
+  "valid_until": 1805104918
 }
